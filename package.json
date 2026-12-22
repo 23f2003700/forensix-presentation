@@ -1,0 +1,16 @@
+{
+  "name": "forensix-presentation",
+  "version": "1.0.0",
+  "description": "Team 02 Forensix: 3D presentation",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --minify --format=iife --target=es2022 --outfile=docs/deck.js"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
+    "esbuild": "^0.28.2",
+    "puppeteer-core": "^26.3.0",
+    "three": "^0.188.0"
+  },
+  "private": true
+}
